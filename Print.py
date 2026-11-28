@@ -1,0 +1,6 @@
+print("Hello how are you?")
+print(5) 
+print("Hello world! \n")
+print("Hi!",5)
+print("Welcome to Python", end= "\n")
+print("Would you like to start here?")
