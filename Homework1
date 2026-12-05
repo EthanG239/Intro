@@ -1,0 +1,13 @@
+import keyword
+person_name = input("What is your name?: ")
+person_skill = input("What is a skill you want to have?: ")
+target_month = input("What month do you expect to have the skill: ")
+daily_minutes = 30
+print("\n MY PERSONAL GOAL PLAN \n")
+print("Name: ", person_name)
+print("Skill: ", person_skill)
+print("Target month: ", target_month)
+print("Daily practice: ", daily_minutes, "minutes")
+print("STATUS:", "NOT STARTED") 
+print("REMINDER: - ","Practice every day!")
+print("In one sentence: ", person_name ,"plans to work on", person_skill, "before", target_month,"with at least", daily_minutes ,"minutes of practice per day")
