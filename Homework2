@@ -1,0 +1,21 @@
+person_name = input("What is your name?: ")
+person_club = input("What is your club's name?: ")
+person_number = 8
+number_of_points = 9.5
+is_active = True
+print("Member number: ", person_number," - type", type(person_number))
+print("Number of points: ",number_of_points," - type:", type(number_of_points))
+print("Active? ", is_active," - type", type(is_active))
+First_three = person_name[0:3]
+Last_letter = person_club[-1:]
+person_number_text = str(person_number)
+person_name_text = str(person_name)
+number_of_points_text = str(number_of_points)
+is_active_text = str(is_active)
+codename = First_three + Last_letter
+print("======MEMBER BADGE ID======")
+print("Member: " + person_name)
+print("Club: " + person_club)
+print("Number of points: " + number_of_points_text,"| Active?: " + is_active_text)
+print("Codename: " + codename)
+
